@@ -1,0 +1,20 @@
+# External dependencies (clone separately, see README)
+code/DeepPATH/
+code/Histomorphological-Phenotype-Learning/
+
+# Data and pipeline outputs
+slides*/
+preprocessing_outputs/
+*.svs
+*.h5
+*.pkl
+*.ckt*
+*.dta
+*.csv
+*.xlsx
+
+# SLURM logs / caches
+*.out
+*.err
+.ipynb_checkpoints/
+__pycache__/
